@@ -1,0 +1,10 @@
+# Build output
+bin/
+obj/
+publish/
+.vs/
+*.user
+
+# App state must never be committed (it lives in %LOCALAPPDATA%\PasswordReminder)
+state.json
+state.json.*
